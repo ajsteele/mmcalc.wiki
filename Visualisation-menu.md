@@ -1,5 +1,3 @@
-# = Visualisation =
-
 #  Scale 
 
 The relative sizes of atoms and bonds can be set relative to MµCalc's own internally-defined 'scale' parameter. By default this is a simple function of the unit cell dimensions a, b and c, but some unit cells, for example those elongated along one side or those containing many atoms, may not work well. You may also wish to standardise this between a series of diagrams.
