@@ -44,8 +44,8 @@ rho_x	rho_y	rho_z	r_x	r_y	r_z	B_x	B_y	B_z	omega
 
 # Files read by MµCalc
 
-MµCalc is capable of reading CIF (Crystallographic Information Format) files [[crystal#CIF-import|via the crystal menu]] in order to import crystal structure data.
+MµCalc is capable of reading CIF (Crystallographic Information Format) files [[via the crystal menu|crystal#CIF-import]] in order to import crystal structure data.
 
 # Files written by MµCalc
 
-MµCalc writes POV-Ray scripts in order to export 3D images for publication etc [[visualisation#POV-Ray export|via the visualisation menu]].
+MµCalc writes POV-Ray scripts in order to export 3D images for publication etc [[via the visualisation menu|visualisation#POV-Ray export]].
