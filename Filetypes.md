@@ -4,7 +4,7 @@ MµCalc can read and write a few different types of file for different purposes.
 
 ## JSON
 
-JSON, or [[http://en.wikipedia.org/wiki/JSON|JavaScript Object Notation]], is a text-based, human-readable data format. It is used by MµCalc to store all kinds of configuration information. It's not particularly efficient, but is easily understood or edited by hand in a simple text editor if required. The types of JSON file written by MµCalc are:
+[JSON](http://en.wikipedia.org/wiki/JSON) or is a text-based, human-readable data format. It is used by MµCalc to store all kinds of configuration information. It's not particularly efficient, but is easily understood or edited by hand in a simple text editor if required. The types of JSON file written by MµCalc are:
 
   * `*.crystal.json`
   * `*.visual.json`
@@ -48,4 +48,4 @@ MµCalc is capable of reading CIF (Crystallographic Information Format) files [[
 
 # Files written by MµCalc
 
-MµCalc writes POV-Ray scripts in order to export 3D images for publication etc [[via the visualisation menu|visualisation#POV-Ray export]].
+MµCalc writes POV-Ray scripts in order to export 3D images for publication etc [[via the visualisation menu|visualisation#POV-Ray-export]].
